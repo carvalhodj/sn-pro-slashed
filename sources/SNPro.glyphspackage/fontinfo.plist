@@ -71,7 +71,7 @@ value = 1;
 }
 );
 date = "2024-11-13 19:12:30 +0000";
-familyName = "SN Pro";
+familyName = "SN Pro Slashed";
 featurePrefixes = (
 {
 automatic = 1;
@@ -1381,7 +1381,7 @@ instances = (
 customParameters = (
 {
 name = fileName;
-value = "SNPro-Variable";
+value = "SNProSlashed-Variable";
 },
 {
 name = "Italic Style Linking";
@@ -1396,13 +1396,13 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "SN Pro";
+value = "SN Pro Slashed";
 }
 );
 },
 {
 key = variationsPostScriptNamePrefix;
-value = SNProVF;
+value = SNProSlashedVF;
 }
 );
 type = variable;
@@ -1411,7 +1411,7 @@ type = variable;
 customParameters = (
 {
 name = fileName;
-value = "SNPro-VariableRegular";
+value = "SNProSlashed-VariableRegular";
 },
 {
 name = "Disable Masters";
@@ -1430,13 +1430,13 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "SN Pro";
+value = "SN Pro Slashed";
 }
 );
 },
 {
 key = variationsPostScriptNamePrefix;
-value = SNProVF;
+value = SNProSlashedVF;
 }
 );
 type = variable;
@@ -1445,7 +1445,7 @@ type = variable;
 customParameters = (
 {
 name = fileName;
-value = "SNPro-VariableItalic";
+value = "SNProSlashed-VariableItalic";
 },
 {
 name = "Disable Masters";
@@ -1464,13 +1464,13 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "SN Pro";
+value = "SN Pro Slashed";
 }
 );
 },
 {
 key = variationsPostScriptNamePrefix;
-value = SNProVF;
+value = SNProSlashedVF;
 }
 );
 type = variable;
